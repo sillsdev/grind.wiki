@@ -1,6 +1,9 @@
 # Requirements
-**Software:** 64 bit Adobe InDesign CC 2019  
-**Operating Systems:** 64 bit versions of Windows 10  
+### Software:
+* 64 bit Adobe InDesign CC 2019 for v1.1
+* 32 bit Adobe InDesign CS5.5 for v1.0 
+### Operating Systems:
+* 64 bit versions of Windows 10  
 
 # Fonts
 We have had issues with certain versions of Padauk 2.9 and Padauk Book 2.9 being incompatible with InDesign (CC2019 and possibly later versions as well) this issue manifests itself by displaying the incorrect glyph for a given Unicode character, for example:
